@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>SardidoPortfolio</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+
+        <div class="main">
+            <div class="navbar">
+             <ul>
+                    <li><a href="#home">HOME</a></li>  
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#myworks">MY WORKS</a></li>
+                    <li><a href="#contact">CONTACT</a></li>     
+                </ul>
+            </div>
+
+        <section id="home">
+
+            <div class="container">
+
+        <div class="info">   
+                <h3>Hi, I'm <span>Joseph</span></h3>
+                <h1><span>I</span>T <span>S</span>TUDENT</h1>
+                <h3>Aspiring Web developer and designer <br> from Cebu, Philippines. 
+                    <br>I plan to create functional websites <br> and do freelancing online.</h3>
+                
+                    <a href="#" class="btn">Contact Me</a>
+                    
+        <div class="icons">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+
+            </div>
+            
+                    <div class="image">
+                    <img src="/pic/joseph.jpg" class="josephpic">
+                        </div>
+                
+            </div>
+                
+        
+    
+            </section>
+        </div>
+ 
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+        
+<section id="about">
+<div class="container">
+    <div class="row">   
+        <div class="about-col-1">
+            <img src="pic/aboutme.jpg">
+</div>
+
+        <div class="about-col-2">
+            <h1>About Me</h1>
+            <div>
+            <p>Hi, I'm Joseph Sardido, a 21-year-old student from Cebu, Philippines. <br> I am currently pursuing a degree in Bachelor of Science in Information Technology <br>at the St.Cecilia's College Cebu Inc. I have a passion for web development and design,<br> and I am eager to learn more about the field.</p>
+            <p>In my free time, I enjoy exploring new technologies and working on personal projects <br> that allow me to apply my skills. I am also interested in freelancing opportunities <br> where I can contribute to real-world projects and gain practical experience.</p>
+            <p>As I continue my studies, I am excited to expand my knowledge and skills
+
+
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links " onclick="opentab('hobbies')">Hobbies</p>
+                <p class="tab-links " onclick="opentab('education')">Education</p> 
+                <p class="tab-links " onclick="opentab('myworks')">My Works</p>
+                <p class="tab-links " onclick="opentab('contact')">Contact</p>
+                 
+            
+                         </div>
+                         <div class="tab-contents active-tab" id="skills">
+                            <ul>
+                                <li><span>JAVA</span><br>Designing App/System Interfaces</li>
+                                <li><span>C Language</span><br>Building C App System</li>
+                                <li><span>App Development</span><br>Building Android/iOS apps</li>
+                            </ul>
+                        </div>   
+                         <div class="tab-contents" id="hobbies">
+                            <ul>
+                                <li><span>Hiking</span><br>Brisk Walking 3hrs</li>
+                                <li><span>LSD Jogging</span><br>Long Distance Jogging</li>
+                                <li><span>Gaming</span><br>Playing MMORPGS and Mobas</li>
+                            </ul>   
+                         </div>
+                         <div class="tab-contents" id="education">
+                            <ul>
+                                <li><span>Elementary</span><br>Lipata Central School</li>
+                                <li><span>JHS and SHS</span><br>IHMA</li>
+                                <li><span>College</span><br>Currently BSIT 3rd year</li>
+                            </ul>
+
+                    </div>
+                            <div class="tab-contents" id="myworks">
+                            <ul>
+                                <li><span>JAVA</span><br>Payslip Generation System</li>
+                                <li><span>C Programming Language</span><br>Hotel Reservation System</li>
+                            </ul>
+                            </div>
+                <div class="tab-contents" id="contact">
+                            <ul>
+                                <li><span>Facebook</span><br>Joseph A. Sardido </li>
+                                <li><span>Instagram</span><br>@twinglockchesire</li>
+                                <li><span>Twitter</span><br>@josephtrash</li>
+                            </ul>
+                        </div>
+                            
+                </div>
+            </div>
+        </div>  
+   </div>
+
+   </section>
+
+   <script>
+var tablinks = document.getElementsByClassName("tab-links");
+var tabcontents = document.getElementsByClassName("tab-contents");
+
+function opentab(tabname) {
+    for (tablink of tablinks) {
+        tablink.classList.remove("active-link");
+    }
+    for (tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+</script>
+
+    </body>
+</html>
